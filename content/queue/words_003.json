@@ -1,0 +1,86 @@
+{
+  "theme": "Food",
+  "hook": "맛있어요",
+  "words": [
+    {
+      "word": "밥",
+      "roman": "bap",
+      "meaning": "rice, meal",
+      "example": "밥 먹었어요?",
+      "example_roman": "bap meogeosseoyo?",
+      "example_en": "Did you eat?"
+    },
+    {
+      "word": "물",
+      "roman": "mul",
+      "meaning": "water",
+      "example": "물 한 잔 주세요.",
+      "example_roman": "mul han jan juseyo",
+      "example_en": "A glass of water, please."
+    },
+    {
+      "word": "김치",
+      "roman": "gimchi",
+      "meaning": "kimchi",
+      "example": "김치가 매워요.",
+      "example_roman": "gimchiga maewoyo",
+      "example_en": "The kimchi is spicy."
+    },
+    {
+      "word": "라면",
+      "roman": "ramyeon",
+      "meaning": "ramen",
+      "example": "라면 먹을래요?",
+      "example_roman": "ramyeon meogeullaeyo?",
+      "example_en": "Do you want to eat ramen?"
+    },
+    {
+      "word": "고기",
+      "roman": "gogi",
+      "meaning": "meat",
+      "example": "고기를 좋아해요.",
+      "example_roman": "gogireul joahaeyo",
+      "example_en": "I like meat."
+    },
+    {
+      "word": "커피",
+      "roman": "keopi",
+      "meaning": "coffee",
+      "example": "아침마다 커피를 마셔요.",
+      "example_roman": "achimmada keopireul masyeoyo",
+      "example_en": "I drink coffee every morning."
+    },
+    {
+      "word": "치킨",
+      "roman": "chikin",
+      "meaning": "fried chicken",
+      "example": "오늘 밤에 치킨 먹자!",
+      "example_roman": "oneul bame chikin meokja!",
+      "example_en": "Let's eat chicken tonight!"
+    },
+    {
+      "word": "맛있어요",
+      "roman": "masisseoyo",
+      "meaning": "It's delicious",
+      "example": "이 떡볶이 정말 맛있어요.",
+      "example_roman": "i tteokbokki jeongmal masisseoyo",
+      "example_en": "This tteokbokki is really delicious."
+    },
+    {
+      "word": "매워요",
+      "roman": "maewoyo",
+      "meaning": "It's spicy",
+      "example": "너무 매워요!",
+      "example_roman": "neomu maewoyo!",
+      "example_en": "It's too spicy!"
+    },
+    {
+      "word": "배고파요",
+      "roman": "baegopayo",
+      "meaning": "I'm hungry",
+      "example": "지금 배고파요.",
+      "example_roman": "jigeum baegopayo",
+      "example_en": "I'm hungry now."
+    }
+  ]
+}

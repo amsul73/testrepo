@@ -1,0 +1,67 @@
+{
+  "title": "Combined Vowels 1",
+  "title_tts": "Combined vowels, part one",
+  "letters": [
+    {
+      "letter": "ㅘ",
+      "roman": "wa",
+      "say": "와",
+      "tip": "ㅗ + ㅏ → 'wa'.",
+      "word": "사과",
+      "word_roman": "sa-gwa",
+      "meaning": "apple",
+      "combo": "ㅗ + ㅏ = ㅘ",
+      "tip_tts": "O plus a. Wa."
+    },
+    {
+      "letter": "ㅝ",
+      "roman": "wo",
+      "say": "워",
+      "tip": "ㅜ + ㅓ → 'wuh'.",
+      "word": "뭐",
+      "word_roman": "mwo",
+      "meaning": "what",
+      "combo": "ㅜ + ㅓ = ㅝ",
+      "tip_tts": "U plus uh. Wuh."
+    },
+    {
+      "letter": "ㅙ",
+      "roman": "wae",
+      "say": "왜",
+      "tip": "ㅗ + ㅐ → 'we' as in 'wet'.",
+      "word": "왜",
+      "word_roman": "wae",
+      "meaning": "why",
+      "combo": "ㅗ + ㅐ = ㅙ",
+      "tip_tts": "O plus e. Like we, in wet."
+    },
+    {
+      "letter": "ㅞ",
+      "roman": "we",
+      "say": "웨",
+      "tip": "ㅜ + ㅔ → also 'we' as in 'wet'.",
+      "word": "웨이터",
+      "word_roman": "we-i-teo",
+      "meaning": "waiter",
+      "combo": "ㅜ + ㅔ = ㅞ",
+      "tip_tts": "U plus e. Also like we, in wet."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "과자",
+      "roman": "gwa-ja",
+      "meaning": "snack"
+    },
+    {
+      "text": "뭐",
+      "roman": "mwo",
+      "meaning": "what"
+    },
+    {
+      "text": "돼지",
+      "roman": "dwae-ji",
+      "meaning": "pig"
+    }
+  ]
+}

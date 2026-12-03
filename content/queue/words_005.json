@@ -1,0 +1,86 @@
+{
+  "theme": "Everyday Verbs",
+  "hook": "좋아하다",
+  "words": [
+    {
+      "word": "먹다",
+      "roman": "meokda",
+      "meaning": "to eat",
+      "example": "같이 먹어요.",
+      "example_roman": "gachi meogeoyo",
+      "example_en": "Let's eat together."
+    },
+    {
+      "word": "마시다",
+      "roman": "masida",
+      "meaning": "to drink",
+      "example": "물을 마셔요.",
+      "example_roman": "mureul masyeoyo",
+      "example_en": "I drink water."
+    },
+    {
+      "word": "가다",
+      "roman": "gada",
+      "meaning": "to go",
+      "example": "어디 가요?",
+      "example_roman": "eodi gayo?",
+      "example_en": "Where are you going?"
+    },
+    {
+      "word": "오다",
+      "roman": "oda",
+      "meaning": "to come",
+      "example": "친구가 와요.",
+      "example_roman": "chinguga wayo",
+      "example_en": "My friend is coming."
+    },
+    {
+      "word": "보다",
+      "roman": "boda",
+      "meaning": "to see, to watch",
+      "example": "드라마를 봐요.",
+      "example_roman": "deuramareul bwayo",
+      "example_en": "I watch dramas."
+    },
+    {
+      "word": "자다",
+      "roman": "jada",
+      "meaning": "to sleep",
+      "example": "일찍 자요.",
+      "example_roman": "iljjik jayo",
+      "example_en": "I go to bed early."
+    },
+    {
+      "word": "좋아하다",
+      "roman": "joahada",
+      "meaning": "to like",
+      "example": "케이팝을 좋아해요.",
+      "example_roman": "keipabeul joahaeyo",
+      "example_en": "I like K-pop."
+    },
+    {
+      "word": "공부하다",
+      "roman": "gongbuhada",
+      "meaning": "to study",
+      "example": "한국어를 공부해요.",
+      "example_roman": "hangugeoreul gongbuhaeyo",
+      "example_en": "I study Korean."
+    },
+    {
+      "word": "사다",
+      "roman": "sada",
+      "meaning": "to buy",
+      "example": "옷을 샀어요.",
+      "example_roman": "oseul sasseoyo",
+      "example_en": "I bought clothes."
+    },
+    {
+      "word": "알다",
+      "roman": "alda",
+      "meaning": "to know",
+      "example": "저도 알아요.",
+      "example_roman": "jeodo arayo",
+      "example_en": "I know, too."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "title": "Y-Vowels",
+  "letters": [
+    {
+      "letter": "ㅑ",
+      "roman": "ya",
+      "say": "야",
+      "tip": "Add a 'y' to ㅏ → 'ya'.",
+      "word": "야구",
+      "word_roman": "ya-gu",
+      "meaning": "baseball",
+      "combo": "ㅏ + one more line = ㅑ",
+      "tip_tts": "Add a y sound. Ya."
+    },
+    {
+      "letter": "ㅕ",
+      "roman": "yeo",
+      "say": "여",
+      "tip": "Add a 'y' to ㅓ → 'yuh'.",
+      "word": "여자",
+      "word_roman": "yeo-ja",
+      "meaning": "woman",
+      "combo": "ㅓ + one more line = ㅕ",
+      "tip_tts": "Add a y sound. Yuh."
+    },
+    {
+      "letter": "ㅛ",
+      "roman": "yo",
+      "say": "요",
+      "tip": "Add a 'y' to ㅗ → 'yo'.",
+      "word": "요리",
+      "word_roman": "yo-ri",
+      "meaning": "cooking",
+      "combo": "ㅗ + one more line = ㅛ",
+      "tip_tts": "Add a y sound. Yo."
+    },
+    {
+      "letter": "ㅠ",
+      "roman": "yu",
+      "say": "유",
+      "tip": "Add a 'y' to ㅜ → 'you'.",
+      "word": "우유",
+      "word_roman": "u-yu",
+      "meaning": "milk",
+      "combo": "ㅜ + one more line = ㅠ",
+      "tip_tts": "Add a y sound. Like you."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "여우",
+      "roman": "yeo-u",
+      "meaning": "fox"
+    },
+    {
+      "text": "우유",
+      "roman": "u-yu",
+      "meaning": "milk"
+    },
+    {
+      "text": "이유",
+      "roman": "i-yu",
+      "meaning": "reason"
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "theme": "K-Drama Words",
+  "hook": "대박",
+  "words": [
+    {
+      "word": "사랑해",
+      "roman": "saranghae",
+      "meaning": "I love you",
+      "example": "너무 사랑해.",
+      "example_roman": "neomu saranghae",
+      "example_en": "I love you so much."
+    },
+    {
+      "word": "대박",
+      "roman": "daebak",
+      "meaning": "Awesome!",
+      "example": "와, 대박!",
+      "example_roman": "wa, daebak!",
+      "example_en": "Wow, awesome!"
+    },
+    {
+      "word": "진짜",
+      "roman": "jinjja",
+      "meaning": "really",
+      "example": "진짜요?",
+      "example_roman": "jinjjayo?",
+      "example_en": "Really?"
+    },
+    {
+      "word": "어떡해",
+      "roman": "eotteokae",
+      "meaning": "What do I do?!",
+      "example": "어떡해, 늦었어!",
+      "example_roman": "eotteokae, neujeosseo!",
+      "example_en": "Oh no, I'm late!"
+    },
+    {
+      "word": "잠깐만",
+      "roman": "jamkkanman",
+      "meaning": "Wait a second",
+      "example": "잠깐만 기다려.",
+      "example_roman": "jamkkanman gidaryeo",
+      "example_en": "Wait a moment."
+    },
+    {
+      "word": "화이팅",
+      "roman": "hwaiting",
+      "meaning": "You can do it!",
+      "example": "시험 화이팅!",
+      "example_roman": "siheom hwaiting!",
+      "example_en": "Good luck on your exam!"
+    },
+    {
+      "word": "아이고",
+      "roman": "aigo",
+      "meaning": "Oh my! / Ugh",
+      "example": "아이고, 힘들어.",
+      "example_roman": "aigo, himdeureo",
+      "example_en": "Ugh, I'm so tired.",
+      "meaning_tts": "Oh my, or ugh."
+    },
+    {
+      "word": "미안해",
+      "roman": "mianhae",
+      "meaning": "I'm sorry (casual)",
+      "example": "정말 미안해.",
+      "example_roman": "jeongmal mianhae",
+      "example_en": "I'm really sorry.",
+      "meaning_tts": "I'm sorry, casual."
+    },
+    {
+      "word": "괜찮아",
+      "roman": "gwaenchana",
+      "meaning": "It's okay / Are you okay? (casual)",
+      "example": "괜찮아? 다쳤어?",
+      "example_roman": "gwaenchana? dachyeosseo?",
+      "example_en": "Are you okay? Are you hurt?",
+      "meaning_tts": "It's okay, or are you okay? Casual."
+    },
+    {
+      "word": "보고 싶어",
+      "roman": "bogo sipeo",
+      "meaning": "I miss you",
+      "example": "벌써 보고 싶어.",
+      "example_roman": "beolsseo bogo sipeo",
+      "example_en": "I miss you already."
+    }
+  ]
+}

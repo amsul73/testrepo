@@ -1,0 +1,67 @@
+{
+  "title": "Consonants 3",
+  "title_tts": "Consonants, part three",
+  "letters": [
+    {
+      "letter": "ㅈ",
+      "roman": "j",
+      "say": "자",
+      "tip": "Like 'j' in 'jam'.",
+      "word": "자전거",
+      "word_roman": "ja-jeon-geo",
+      "meaning": "bicycle",
+      "combo": "ㅈ + ㅏ = 자",
+      "tip_tts": "Like j, as in jam."
+    },
+    {
+      "letter": "ㅊ",
+      "roman": "ch",
+      "say": "차",
+      "tip": "Like 'ch' in 'church', with a puff of air.",
+      "word": "치마",
+      "word_roman": "chi-ma",
+      "meaning": "skirt",
+      "combo": "ㅈ + one line = ㅊ",
+      "tip_tts": "Like ch in church, with a puff of air."
+    },
+    {
+      "letter": "ㅋ",
+      "roman": "k",
+      "say": "카",
+      "tip": "A strong 'k' with a puff of air.",
+      "word": "커피",
+      "word_roman": "keo-pi",
+      "meaning": "coffee",
+      "combo": "ㄱ + one line = ㅋ",
+      "tip_tts": "A strong k, with a puff of air."
+    },
+    {
+      "letter": "ㅌ",
+      "roman": "t",
+      "say": "타",
+      "tip": "A strong 't' with a puff of air.",
+      "word": "토마토",
+      "word_roman": "to-ma-to",
+      "meaning": "tomato",
+      "combo": "ㄷ + one line = ㅌ",
+      "tip_tts": "A strong t, with a puff of air."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "기차",
+      "roman": "gi-cha",
+      "meaning": "train"
+    },
+    {
+      "text": "모자",
+      "roman": "mo-ja",
+      "meaning": "hat"
+    },
+    {
+      "text": "코",
+      "roman": "ko",
+      "meaning": "nose"
+    }
+  ]
+}

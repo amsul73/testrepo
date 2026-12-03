@@ -1,0 +1,56 @@
+{
+  "title": "Final Consonants 2",
+  "title_tts": "More final consonants",
+  "letters": [
+    {
+      "letter": "ㅂ",
+      "roman": "-p",
+      "say": "압",
+      "tip": "At the bottom: a short, stopped 'p'.",
+      "word": "밥",
+      "word_roman": "bap",
+      "meaning": "rice, meal",
+      "combo": "아 + ㅂ = 압",
+      "tip_tts": "At the bottom, it is a short, stopped p."
+    },
+    {
+      "letter": "ㅇ",
+      "roman": "-ng",
+      "say": "앙",
+      "tip": "At the bottom: 'ng' as in 'song'.",
+      "word": "강",
+      "word_roman": "gang",
+      "meaning": "river",
+      "combo": "아 + ㅇ = 앙",
+      "tip_tts": "At the bottom, it is ng, as in song."
+    },
+    {
+      "letter": "ㅅ",
+      "roman": "-t",
+      "say": "앗",
+      "tip": "At the bottom: a stopped 't'. So are ㄷ ㅈ ㅊ ㅌ ㅎ!",
+      "word": "옷",
+      "word_roman": "ot",
+      "meaning": "clothes",
+      "combo": "아 + ㅅ = 앗",
+      "tip_tts": "At the bottom, it is a short, stopped t. Five other consonants do the same!"
+    }
+  ],
+  "quiz": [
+    {
+      "text": "사랑",
+      "roman": "sa-rang",
+      "meaning": "love"
+    },
+    {
+      "text": "김밥",
+      "roman": "gim-bap",
+      "meaning": "gimbap"
+    },
+    {
+      "text": "감사합니다",
+      "roman": "gam-sa-ham-ni-da",
+      "meaning": "thank you"
+    }
+  ]
+}

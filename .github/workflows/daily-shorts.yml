@@ -1,0 +1,79 @@
+name: daily-shorts
+
+# 매일 한국어 쇼츠 1개를 렌더 → GitHub Release로 올림 (한글 시리즈 → 끝나면 단어 시리즈 순서).
+# 업로드는 Claude가 Release에서 받아 YouTube / Instagram / TikTok에 올림.
+on:
+  schedule:
+    # GitHub 예약 실행은 늦거나 건너뛰는 일이 있어 여러 번 시도. 그날(KST) 영상이 있으면 바로 종료.
+    - cron: "7 19 * * *"    # 04:07 KST
+    - cron: "7 21 * * *"    # 06:07 KST
+    - cron: "7 23 * * *"    # 08:07 KST
+    - cron: "7 2 * * *"     # 11:07 KST
+  workflow_dispatch:
+    inputs:
+      kind:
+        description: "next(순서대로) / hangul / words / voices(음성 샘플)"
+        default: "next"
+      count:
+        description: "몇 개 렌더할지"
+        default: "1"
+
+permissions:
+  contents: write
+
+concurrency: daily-shorts
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Skip if today's video already exists
+        id: guard
+        if: github.event_name == 'schedule'
+        run: |
+          today=$(date +%F)
+          if python3 -c "import json,sys; h=json.load(open('data/history.json')); sys.exit(0 if any(r.get('date')=='$today' for r in h.get('rendered',[])) else 1)"; then
+            echo "오늘($today) 영상은 이미 생성됨 → 건너뜀"; echo "skip=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v6
+        if: steps.guard.outputs.skip != 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        if: steps.guard.outputs.skip != 'true'
+        run: |
+          APT_OPTS="-o Acquire::Retries=5 -o Acquire::http::Timeout=30"
+          for i in 1 2 3; do
+            sudo apt-get update -qq $APT_OPTS && sudo apt-get install -y -qq $APT_OPTS ffmpeg fonts-noto-cjk && break
+            [ "$i" = 3 ] && exit 1; echo "apt failed ($i), retry in 60s"; sleep 60
+          done
+          pip install -r requirements.txt
+
+      - name: Render
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          CHANNEL_NAME: ${{ vars.CHANNEL_NAME || 'Daily Korean' }}
+          VOICE_KO: ${{ vars.VOICE_KO || 'ko-KR-SunHiNeural' }}
+          VOICE_EN: ${{ vars.VOICE_EN || 'en-US-JennyNeural' }}
+        run: python -m shorts "${{ inputs.kind || 'next' }}" --count "${{ inputs.count || '1' }}"
+
+      - name: Publish to Releases
+        if: steps.guard.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/publish_releases.sh
+
+      - name: Commit history
+        if: steps.guard.outputs.skip != 'true'
+        run: |
+          git config user.name "shorts-bot"
+          git config user.email "shorts-bot@users.noreply.github.com"
+          git add -A data content
+          git diff --cached --quiet || git commit -m "chore: render shorts $(date +%F)"
+          git push

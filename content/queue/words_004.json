@@ -1,0 +1,86 @@
+{
+  "theme": "Places",
+  "hook": "화장실",
+  "words": [
+    {
+      "word": "집",
+      "roman": "jip",
+      "meaning": "home, house",
+      "example": "지금 집에 가요.",
+      "example_roman": "jigeum jibe gayo",
+      "example_en": "I'm going home now."
+    },
+    {
+      "word": "학교",
+      "roman": "hakgyo",
+      "meaning": "school",
+      "example": "학교에 버스로 가요.",
+      "example_roman": "hakgyoe beoseuro gayo",
+      "example_en": "I go to school by bus."
+    },
+    {
+      "word": "회사",
+      "roman": "hoesa",
+      "meaning": "company, office",
+      "example": "회사가 멀어요.",
+      "example_roman": "hoesaga meoreoyo",
+      "example_en": "My office is far."
+    },
+    {
+      "word": "화장실",
+      "roman": "hwajangsil",
+      "meaning": "bathroom",
+      "example": "화장실이 어디예요?",
+      "example_roman": "hwajangsiri eodiyeyo?",
+      "example_en": "Where is the bathroom?"
+    },
+    {
+      "word": "편의점",
+      "roman": "pyeonuijeom",
+      "meaning": "convenience store",
+      "example": "편의점에서 우유를 샀어요.",
+      "example_roman": "pyeonuijeomeseo uyureul sasseoyo",
+      "example_en": "I bought milk at the convenience store."
+    },
+    {
+      "word": "식당",
+      "roman": "sikdang",
+      "meaning": "restaurant",
+      "example": "이 식당은 유명해요.",
+      "example_roman": "i sikdangeun yumyeonghaeyo",
+      "example_en": "This restaurant is famous."
+    },
+    {
+      "word": "카페",
+      "roman": "kape",
+      "meaning": "café",
+      "example": "카페에서 공부해요.",
+      "example_roman": "kapeeseo gongbuhaeyo",
+      "example_en": "I study at a café."
+    },
+    {
+      "word": "병원",
+      "roman": "byeongwon",
+      "meaning": "hospital",
+      "example": "병원에 가야 해요.",
+      "example_roman": "byeongwone gaya haeyo",
+      "example_en": "I have to go to the hospital."
+    },
+    {
+      "word": "역",
+      "roman": "yeok",
+      "meaning": "station",
+      "example": "역 앞에서 만나요.",
+      "example_roman": "yeok apeseo mannayo",
+      "example_en": "Let's meet in front of the station."
+    },
+    {
+      "word": "공항",
+      "roman": "gonghang",
+      "meaning": "airport",
+      "example": "공항까지 얼마나 걸려요?",
+      "example_roman": "gonghangkkaji eolmana geollyeoyo?",
+      "example_en": "How long does it take to the airport?"
+    }
+  ]
+}

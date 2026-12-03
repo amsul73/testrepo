@@ -1,0 +1,87 @@
+{
+  "theme": "Feelings",
+  "hook": "행복해요",
+  "words": [
+    {
+      "word": "좋아요",
+      "roman": "joayo",
+      "meaning": "It's good",
+      "example": "날씨가 좋아요.",
+      "example_roman": "nalssiga joayo",
+      "example_en": "The weather is nice."
+    },
+    {
+      "word": "싫어요",
+      "roman": "sireoyo",
+      "meaning": "I don't like it",
+      "example": "벌레는 싫어요.",
+      "example_roman": "beolleneun sireoyo",
+      "example_en": "I don't like bugs."
+    },
+    {
+      "word": "행복해요",
+      "roman": "haengbokaeyo",
+      "meaning": "I'm happy",
+      "example": "지금 너무 행복해요.",
+      "example_roman": "jigeum neomu haengbokaeyo",
+      "example_en": "I'm so happy right now."
+    },
+    {
+      "word": "슬퍼요",
+      "roman": "seulpeoyo",
+      "meaning": "I'm sad / It's sad",
+      "example": "이 영화는 슬퍼요.",
+      "example_roman": "i yeonghwaneun seulpeoyo",
+      "example_en": "This movie is sad.",
+      "meaning_tts": "I'm sad, or it's sad."
+    },
+    {
+      "word": "피곤해요",
+      "roman": "pigonhaeyo",
+      "meaning": "I'm tired",
+      "example": "오늘 피곤해요.",
+      "example_roman": "oneul pigonhaeyo",
+      "example_en": "I'm tired today."
+    },
+    {
+      "word": "재미있어요",
+      "roman": "jaemiisseoyo",
+      "meaning": "It's fun",
+      "example": "한국어 공부는 재미있어요.",
+      "example_roman": "hangugeo gongbuneun jaemiisseoyo",
+      "example_en": "Studying Korean is fun."
+    },
+    {
+      "word": "무서워요",
+      "roman": "museowoyo",
+      "meaning": "It's scary",
+      "example": "공포 영화는 무서워요.",
+      "example_roman": "gongpo yeonghwaneun museowoyo",
+      "example_en": "Horror movies are scary."
+    },
+    {
+      "word": "배불러요",
+      "roman": "baebulleoyo",
+      "meaning": "I'm full",
+      "example": "많이 먹어서 배불러요.",
+      "example_roman": "mani meogeoseo baebulleoyo",
+      "example_en": "I ate a lot, so I'm full."
+    },
+    {
+      "word": "심심해요",
+      "roman": "simsimhaeyo",
+      "meaning": "I'm bored",
+      "example": "주말에 심심해요.",
+      "example_roman": "jumare simsimhaeyo",
+      "example_en": "I'm bored on weekends."
+    },
+    {
+      "word": "바빠요",
+      "roman": "bappayo",
+      "meaning": "I'm busy",
+      "example": "요즘 너무 바빠요.",
+      "example_roman": "yojeum neomu bappayo",
+      "example_en": "I'm so busy these days."
+    }
+  ]
+}

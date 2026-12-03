@@ -1,0 +1,66 @@
+{
+  "title": "Consonants 1",
+  "letters": [
+    {
+      "letter": "ㄱ",
+      "roman": "g / k",
+      "say": "가",
+      "tip": "Like 'g' in 'go' — soft, close to 'k'.",
+      "word": "가방",
+      "word_roman": "ga-bang",
+      "meaning": "bag",
+      "combo": "ㄱ + ㅏ = 가",
+      "tip_tts": "Like g in go. Soft, close to a k sound."
+    },
+    {
+      "letter": "ㄴ",
+      "roman": "n",
+      "say": "나",
+      "tip": "Like 'n' in 'no'.",
+      "word": "나무",
+      "word_roman": "na-mu",
+      "meaning": "tree",
+      "combo": "ㄴ + ㅏ = 나",
+      "tip_tts": "Like n, as in no."
+    },
+    {
+      "letter": "ㄷ",
+      "roman": "d / t",
+      "say": "다",
+      "tip": "Like 'd' in 'do' — soft, close to 't'.",
+      "word": "다리",
+      "word_roman": "da-ri",
+      "meaning": "leg",
+      "combo": "ㄷ + ㅏ = 다",
+      "tip_tts": "Like d in do. Soft, close to a t sound."
+    },
+    {
+      "letter": "ㄹ",
+      "roman": "r / l",
+      "say": "라",
+      "tip": "Between 'r' and 'l' — a quick tap of the tongue.",
+      "word": "라면",
+      "word_roman": "ra-myeon",
+      "meaning": "ramen",
+      "combo": "ㄹ + ㅏ = 라",
+      "tip_tts": "Between r and l. A quick tap of the tongue."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "나라",
+      "roman": "na-ra",
+      "meaning": "country"
+    },
+    {
+      "text": "고기",
+      "roman": "go-gi",
+      "meaning": "meat"
+    },
+    {
+      "text": "도로",
+      "roman": "do-ro",
+      "meaning": "road"
+    }
+  ]
+}

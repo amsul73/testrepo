@@ -1,0 +1,63 @@
+{
+  "title": "Basic Vowels 1",
+  "letters": [
+    {
+      "letter": "ㅏ",
+      "roman": "a",
+      "say": "아",
+      "tip": "Like 'ah' in 'father'. The circle ㅇ is silent here.",
+      "word": "아이",
+      "word_roman": "a-i",
+      "meaning": "child",
+      "combo": "ㅇ + ㅏ = 아",
+      "tip_tts": "Sounds like ah, as in father. The circle in front is silent."
+    },
+    {
+      "letter": "ㅓ",
+      "roman": "eo",
+      "say": "어",
+      "tip": "Like 'uh' — mouth open, lips relaxed.",
+      "word": "어머니",
+      "word_roman": "eo-meo-ni",
+      "meaning": "mother",
+      "combo": "ㅇ + ㅓ = 어",
+      "tip_tts": "Sounds like uh, with your mouth open and lips relaxed."
+    },
+    {
+      "letter": "ㅗ",
+      "roman": "o",
+      "say": "오",
+      "tip": "Like 'o' in 'go' — round your lips.",
+      "word": "오이",
+      "word_roman": "o-i",
+      "meaning": "cucumber",
+      "combo": "ㅇ + ㅗ = 오",
+      "tip_tts": "Sounds like o in go. Round your lips."
+    },
+    {
+      "letter": "ㅜ",
+      "roman": "u",
+      "say": "우",
+      "tip": "Like 'oo' in 'moon'.",
+      "word": "우유",
+      "word_roman": "u-yu",
+      "meaning": "milk",
+      "combo": "ㅇ + ㅜ = 우",
+      "tip_tts": "Sounds like oo, as in moon."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "오",
+      "roman": "o"
+    },
+    {
+      "text": "어",
+      "roman": "eo"
+    },
+    {
+      "text": "우",
+      "roman": "u"
+    }
+  ]
+}

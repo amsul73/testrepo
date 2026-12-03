@@ -1,0 +1,67 @@
+{
+  "title": "ㅍ ㅎ + Y-Vowels 2",
+  "title_tts": "Two more consonants and two more vowels",
+  "letters": [
+    {
+      "letter": "ㅍ",
+      "roman": "p",
+      "say": "파",
+      "tip": "A strong 'p' with a puff of air.",
+      "word": "포도",
+      "word_roman": "po-do",
+      "meaning": "grapes",
+      "combo": "ㅍ + ㅏ = 파",
+      "tip_tts": "A strong p, with a puff of air."
+    },
+    {
+      "letter": "ㅎ",
+      "roman": "h",
+      "say": "하",
+      "tip": "Like 'h' in 'hi'.",
+      "word": "하나",
+      "word_roman": "ha-na",
+      "meaning": "one",
+      "combo": "ㅎ + ㅏ = 하",
+      "tip_tts": "Like h, as in hi."
+    },
+    {
+      "letter": "ㅒ",
+      "roman": "yae",
+      "say": "얘",
+      "tip": "Add a 'y' to ㅐ → 'yeh'.",
+      "word": "얘기",
+      "word_roman": "yae-gi",
+      "meaning": "story, chat",
+      "combo": "ㅐ + one more line = ㅒ",
+      "tip_tts": "Add a y sound. Yeh."
+    },
+    {
+      "letter": "ㅖ",
+      "roman": "ye",
+      "say": "예",
+      "tip": "Add a 'y' to ㅔ → 'yeh'.",
+      "word": "시계",
+      "word_roman": "si-gye",
+      "meaning": "clock",
+      "combo": "ㅔ + one more line = ㅖ",
+      "tip_tts": "Add a y sound. Yeh."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "하마",
+      "roman": "ha-ma",
+      "meaning": "hippo"
+    },
+    {
+      "text": "피자",
+      "roman": "pi-ja",
+      "meaning": "pizza"
+    },
+    {
+      "text": "휴지",
+      "roman": "hyu-ji",
+      "meaning": "tissue"
+    }
+  ]
+}

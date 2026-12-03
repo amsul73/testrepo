@@ -1,0 +1,43 @@
+name: sample-render
+
+# 코드/샘플이 바뀌면 샘플 영상 2개(한글·단어 Day 1)를 테스트 Release(…_sample, prerelease)로 올림.
+# 매일 생성 기록(history)에는 영향 없음. 어느 브랜치에서 push해도 실행됨.
+on:
+  push:
+    paths:
+      - "shorts/**"
+      - "content/samples/**"
+      - ".github/workflows/sample-render.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: sample-render
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      TZ: Asia/Seoul
+      TTS_STRICT: "1"   # 샘플은 대체 음성 없이 edge-tts로만
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-cjk
+          pip install -r requirements.txt
+      - name: Render samples
+        run: |
+          python -m shorts check
+          python -m shorts voices
+          python -m shorts hangul --file content/samples/hangul_sample.json
+          python -m shorts words --file content/samples/words_sample.json
+      - name: Publish as prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: scripts/publish_releases.sh _sample --prerelease

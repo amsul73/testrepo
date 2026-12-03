@@ -1,0 +1,56 @@
+{
+  "title": "Combined Vowels 2",
+  "title_tts": "Combined vowels, part two",
+  "letters": [
+    {
+      "letter": "ㅚ",
+      "roman": "oe",
+      "say": "외",
+      "tip": "ㅗ + ㅣ → sounds like 'we' as in 'wet'.",
+      "word": "회사",
+      "word_roman": "hoe-sa",
+      "meaning": "company",
+      "combo": "ㅗ + ㅣ = ㅚ",
+      "tip_tts": "O plus ee. It sounds like we, in wet."
+    },
+    {
+      "letter": "ㅟ",
+      "roman": "wi",
+      "say": "위",
+      "tip": "ㅜ + ㅣ → 'wee'.",
+      "word": "귀",
+      "word_roman": "gwi",
+      "meaning": "ear",
+      "combo": "ㅜ + ㅣ = ㅟ",
+      "tip_tts": "U plus ee. Wee."
+    },
+    {
+      "letter": "ㅢ",
+      "roman": "ui",
+      "say": "의",
+      "tip": "ㅡ + ㅣ → slide from ㅡ to ㅣ.",
+      "word": "의사",
+      "word_roman": "ui-sa",
+      "meaning": "doctor",
+      "combo": "ㅡ + ㅣ = ㅢ",
+      "tip_tts": "Slide quickly from the flat uh sound to ee."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "쉬다",
+      "roman": "swi-da",
+      "meaning": "to rest"
+    },
+    {
+      "text": "의자",
+      "roman": "ui-ja",
+      "meaning": "chair"
+    },
+    {
+      "text": "최고",
+      "roman": "choe-go",
+      "meaning": "the best"
+    }
+  ]
+}

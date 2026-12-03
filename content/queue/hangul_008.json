@@ -1,0 +1,78 @@
+{
+  "title": "Double Consonants",
+  "title_tts": "Double consonants",
+  "letters": [
+    {
+      "letter": "ㄲ",
+      "roman": "kk",
+      "say": "까",
+      "tip": "A tense 'k' — tight throat, no puff of air.",
+      "word": "꼬리",
+      "word_roman": "kko-ri",
+      "meaning": "tail",
+      "combo": "ㄱ + ㄱ = ㄲ",
+      "tip_tts": "A tense k. Tight throat, no puff of air."
+    },
+    {
+      "letter": "ㄸ",
+      "roman": "tt",
+      "say": "따",
+      "tip": "A tense 't' — no puff of air.",
+      "word": "딸기",
+      "word_roman": "ttal-gi",
+      "meaning": "strawberry",
+      "combo": "ㄷ + ㄷ = ㄸ",
+      "tip_tts": "A tense t. No puff of air."
+    },
+    {
+      "letter": "ㅃ",
+      "roman": "pp",
+      "say": "빠",
+      "tip": "A tense 'p' — no puff of air.",
+      "word": "빵",
+      "word_roman": "ppang",
+      "meaning": "bread",
+      "combo": "ㅂ + ㅂ = ㅃ",
+      "tip_tts": "A tense p. No puff of air."
+    },
+    {
+      "letter": "ㅆ",
+      "roman": "ss",
+      "say": "싸",
+      "tip": "A sharp, tense 's'.",
+      "word": "비싸다",
+      "word_roman": "bi-ssa-da",
+      "meaning": "expensive",
+      "combo": "ㅅ + ㅅ = ㅆ",
+      "tip_tts": "A sharp, tense s."
+    },
+    {
+      "letter": "ㅉ",
+      "roman": "jj",
+      "say": "짜",
+      "tip": "A tense 'j' — no puff of air.",
+      "word": "짜다",
+      "word_roman": "jja-da",
+      "meaning": "salty",
+      "combo": "ㅈ + ㅈ = ㅉ",
+      "tip_tts": "A tense j. No puff of air."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "아빠",
+      "roman": "a-ppa",
+      "meaning": "dad"
+    },
+    {
+      "text": "토끼",
+      "roman": "to-kki",
+      "meaning": "rabbit"
+    },
+    {
+      "text": "가짜",
+      "roman": "ga-jja",
+      "meaning": "fake"
+    }
+  ]
+}

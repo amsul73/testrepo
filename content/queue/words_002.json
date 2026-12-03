@@ -1,0 +1,90 @@
+{
+  "theme": "Family",
+  "hook": "가족",
+  "words": [
+    {
+      "word": "엄마",
+      "roman": "eomma",
+      "meaning": "Mom",
+      "example": "엄마, 사랑해요.",
+      "example_roman": "eomma, saranghaeyo",
+      "example_en": "Mom, I love you."
+    },
+    {
+      "word": "아빠",
+      "roman": "appa",
+      "meaning": "Dad",
+      "example": "아빠는 회사원이에요.",
+      "example_roman": "appaneun hoesawonieyo",
+      "example_en": "My dad is an office worker."
+    },
+    {
+      "word": "언니",
+      "roman": "eonni",
+      "meaning": "older sister (for girls)",
+      "example": "언니랑 같이 살아요.",
+      "example_roman": "eonnirang gachi sarayo",
+      "example_en": "I live with my older sister.",
+      "meaning_tts": "Older sister, when a girl says it."
+    },
+    {
+      "word": "누나",
+      "roman": "nuna",
+      "meaning": "older sister (for boys)",
+      "example": "누나가 요리를 잘해요.",
+      "example_roman": "nunaga yorireul jalhaeyo",
+      "example_en": "My older sister is a good cook.",
+      "meaning_tts": "Older sister, when a boy says it."
+    },
+    {
+      "word": "오빠",
+      "roman": "oppa",
+      "meaning": "older brother (for girls)",
+      "example": "오빠, 어디 가?",
+      "example_roman": "oppa, eodi ga?",
+      "example_en": "Oppa, where are you going?",
+      "meaning_tts": "Older brother, when a girl says it."
+    },
+    {
+      "word": "형",
+      "roman": "hyeong",
+      "meaning": "older brother (for boys)",
+      "example": "형은 키가 커요.",
+      "example_roman": "hyeongeun kiga keoyo",
+      "example_en": "My older brother is tall.",
+      "meaning_tts": "Older brother, when a boy says it."
+    },
+    {
+      "word": "동생",
+      "roman": "dongsaeng",
+      "meaning": "younger sibling",
+      "example": "동생이 두 명 있어요.",
+      "example_roman": "dongsaengi du myeong isseoyo",
+      "example_en": "I have two younger siblings."
+    },
+    {
+      "word": "할머니",
+      "roman": "halmeoni",
+      "meaning": "grandma",
+      "example": "할머니 댁에 가요.",
+      "example_roman": "halmeoni daege gayo",
+      "example_en": "I'm going to my grandma's house."
+    },
+    {
+      "word": "할아버지",
+      "roman": "harabeoji",
+      "meaning": "grandpa",
+      "example": "할아버지가 웃으세요.",
+      "example_roman": "harabeojiga useuseyo",
+      "example_en": "Grandpa is smiling."
+    },
+    {
+      "word": "가족",
+      "roman": "gajok",
+      "meaning": "family",
+      "example": "우리 가족은 네 명이에요.",
+      "example_roman": "uri gajogeun ne myeongieyo",
+      "example_en": "There are four people in my family."
+    }
+  ]
+}

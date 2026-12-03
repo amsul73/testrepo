@@ -1,0 +1,67 @@
+{
+  "title": "Final Consonants 1",
+  "title_tts": "Final consonants, called batchim",
+  "letters": [
+    {
+      "letter": "ㄱ",
+      "roman": "-k",
+      "say": "악",
+      "tip": "At the bottom of a block, ㄱ is a short, stopped 'k'.",
+      "word": "책",
+      "word_roman": "chaek",
+      "meaning": "book",
+      "combo": "아 + ㄱ = 악",
+      "tip_tts": "At the bottom of a block, it is a short, stopped k."
+    },
+    {
+      "letter": "ㄴ",
+      "roman": "-n",
+      "say": "안",
+      "tip": "At the bottom: 'n'.",
+      "word": "산",
+      "word_roman": "san",
+      "meaning": "mountain",
+      "combo": "아 + ㄴ = 안",
+      "tip_tts": "At the bottom, it is n."
+    },
+    {
+      "letter": "ㄹ",
+      "roman": "-l",
+      "say": "알",
+      "tip": "At the bottom: 'l'.",
+      "word": "물",
+      "word_roman": "mul",
+      "meaning": "water",
+      "combo": "아 + ㄹ = 알",
+      "tip_tts": "At the bottom, it is l."
+    },
+    {
+      "letter": "ㅁ",
+      "roman": "-m",
+      "say": "암",
+      "tip": "At the bottom: 'm' — close your lips.",
+      "word": "밤",
+      "word_roman": "bam",
+      "meaning": "night",
+      "combo": "아 + ㅁ = 암",
+      "tip_tts": "At the bottom, it is m. Close your lips."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "한국",
+      "roman": "Han-guk",
+      "meaning": "Korea"
+    },
+    {
+      "text": "사람",
+      "roman": "sa-ram",
+      "meaning": "person"
+    },
+    {
+      "text": "서울",
+      "roman": "Seo-ul",
+      "meaning": "Seoul"
+    }
+  ]
+}

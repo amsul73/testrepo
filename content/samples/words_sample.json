@@ -1,0 +1,88 @@
+{
+  "theme": "Greetings",
+  "hook": "안녕하세요",
+  "words": [
+    {
+      "word": "안녕하세요",
+      "roman": "annyeonghaseyo",
+      "meaning": "Hello",
+      "example": "안녕하세요, 저는 민수예요.",
+      "example_roman": "annyeonghaseyo, jeoneun Minsu-yeyo",
+      "example_en": "Hello, I'm Minsu."
+    },
+    {
+      "word": "감사합니다",
+      "roman": "gamsahamnida",
+      "meaning": "Thank you",
+      "example": "정말 감사합니다.",
+      "example_roman": "jeongmal gamsahamnida",
+      "example_en": "Thank you so much."
+    },
+    {
+      "word": "네",
+      "roman": "ne",
+      "meaning": "Yes",
+      "example": "네, 맞아요.",
+      "example_roman": "ne, majayo",
+      "example_en": "Yes, that's right."
+    },
+    {
+      "word": "아니요",
+      "roman": "aniyo",
+      "meaning": "No",
+      "example": "아니요, 괜찮아요.",
+      "example_roman": "aniyo, gwaenchanayo",
+      "example_en": "No, I'm okay."
+    },
+    {
+      "word": "죄송합니다",
+      "roman": "joesonghamnida",
+      "meaning": "I'm sorry",
+      "example": "늦어서 죄송합니다.",
+      "example_roman": "neujeoseo joesonghamnida",
+      "example_en": "Sorry I'm late."
+    },
+    {
+      "word": "괜찮아요",
+      "roman": "gwaenchanayo",
+      "meaning": "It's okay",
+      "example": "정말 괜찮아요.",
+      "example_roman": "jeongmal gwaenchanayo",
+      "example_en": "It's really okay."
+    },
+    {
+      "word": "주세요",
+      "roman": "juseyo",
+      "meaning": "Please give me",
+      "example": "물 주세요.",
+      "example_roman": "mul juseyo",
+      "example_en": "Water, please."
+    },
+    {
+      "word": "만나서 반가워요",
+      "roman": "mannaseo bangawoyo",
+      "meaning": "Nice to meet you",
+      "example": "저도 만나서 반가워요.",
+      "example_roman": "jeodo mannaseo bangawoyo",
+      "example_en": "Nice to meet you, too."
+    },
+    {
+      "word": "잘 먹겠습니다",
+      "roman": "jal meokgetseumnida",
+      "meaning": "Thanks for the meal!",
+      "example": "와, 잘 먹겠습니다!",
+      "example_roman": "wa, jal meokgetseumnida!",
+      "example_en": "Wow, thanks for the meal!",
+      "meaning_tts": "Thanks for the meal. You say it before eating."
+    },
+    {
+      "word": "안녕히 가세요",
+      "roman": "annyeonghi gaseyo",
+      "meaning": "Goodbye (to someone leaving)",
+      "example": "내일 봐요, 안녕히 가세요!",
+      "example_roman": "naeil bwayo, annyeonghi gaseyo!",
+      "example_en": "See you tomorrow, goodbye!",
+      "meaning_tts": "Goodbye, to someone who is leaving."
+    }
+  ]
+}

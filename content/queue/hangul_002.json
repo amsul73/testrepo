@@ -1,0 +1,66 @@
+{
+  "title": "Basic Vowels 2",
+  "letters": [
+    {
+      "letter": "ㅡ",
+      "roman": "eu",
+      "say": "으",
+      "tip": "Smile and say 'uh' — lips flat, not round.",
+      "word": "그림",
+      "word_roman": "geu-rim",
+      "meaning": "picture",
+      "combo": "ㅇ + ㅡ = 으",
+      "tip_tts": "Smile and make a soft uh sound. Keep your lips flat."
+    },
+    {
+      "letter": "ㅣ",
+      "roman": "i",
+      "say": "이",
+      "tip": "Like 'ee' in 'see'.",
+      "word": "이름",
+      "word_roman": "i-reum",
+      "meaning": "name",
+      "combo": "ㅇ + ㅣ = 이",
+      "tip_tts": "Sounds like ee, as in see."
+    },
+    {
+      "letter": "ㅐ",
+      "roman": "ae",
+      "say": "애",
+      "tip": "Like 'e' in 'bed'.",
+      "word": "개",
+      "word_roman": "gae",
+      "meaning": "dog",
+      "combo": "ㅇ + ㅐ = 애",
+      "tip_tts": "Sounds like e, as in bed."
+    },
+    {
+      "letter": "ㅔ",
+      "roman": "e",
+      "say": "에",
+      "tip": "Also like 'e' in 'bed' — today it sounds the same as ㅐ!",
+      "word": "네",
+      "word_roman": "ne",
+      "meaning": "yes",
+      "combo": "ㅇ + ㅔ = 에",
+      "tip_tts": "Also like e in bed. Today, it sounds the same as the last letter!"
+    }
+  ],
+  "quiz": [
+    {
+      "text": "아이",
+      "roman": "a-i",
+      "meaning": "child"
+    },
+    {
+      "text": "오이",
+      "roman": "o-i",
+      "meaning": "cucumber"
+    },
+    {
+      "text": "이",
+      "roman": "i",
+      "meaning": "two"
+    }
+  ]
+}

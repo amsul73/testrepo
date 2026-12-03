@@ -1,0 +1,66 @@
+{
+  "title": "Consonants 2",
+  "letters": [
+    {
+      "letter": "ㅁ",
+      "roman": "m",
+      "say": "마",
+      "tip": "Like 'm' in 'mom'.",
+      "word": "머리",
+      "word_roman": "meo-ri",
+      "meaning": "head",
+      "combo": "ㅁ + ㅏ = 마",
+      "tip_tts": "Like m, as in mom."
+    },
+    {
+      "letter": "ㅂ",
+      "roman": "b / p",
+      "say": "바",
+      "tip": "Like 'b' in 'boy' — soft, close to 'p'.",
+      "word": "바다",
+      "word_roman": "ba-da",
+      "meaning": "sea",
+      "combo": "ㅂ + ㅏ = 바",
+      "tip_tts": "Like b in boy. Soft, close to a p sound."
+    },
+    {
+      "letter": "ㅅ",
+      "roman": "s",
+      "say": "사",
+      "tip": "Like 's' in 'sun'. Before ㅣ it sounds like 'sh'.",
+      "word": "사과",
+      "word_roman": "sa-gwa",
+      "meaning": "apple",
+      "combo": "ㅅ + ㅏ = 사",
+      "tip_tts": "Like s in sun. Before the ee vowel, it sounds like sh."
+    },
+    {
+      "letter": "ㅇ",
+      "roman": "silent / ng",
+      "say": "아",
+      "tip": "Silent at the start of a block. At the bottom it's 'ng'.",
+      "word": "영어",
+      "word_roman": "yeong-eo",
+      "meaning": "English",
+      "combo": "ㅇ + ㅏ = 아",
+      "tip_tts": "Silent at the start of a block. At the bottom, it sounds like ng."
+    }
+  ],
+  "quiz": [
+    {
+      "text": "바나나",
+      "roman": "ba-na-na",
+      "meaning": "banana"
+    },
+    {
+      "text": "나비",
+      "roman": "na-bi",
+      "meaning": "butterfly"
+    },
+    {
+      "text": "소리",
+      "roman": "so-ri",
+      "meaning": "sound"
+    }
+  ]
+}
