@@ -1,5 +1,5 @@
 {
-  "hangul_day": 2,
+  "hangul_day": 3,
   "words_day": 0,
   "words": [],
   "rendered": [
@@ -15,6 +15,13 @@
       "type": "hangul",
       "day": 2,
       "file": "hangul_002.json",
+      "tts": "edge"
+    },
+    {
+      "date": "2026-12-05",
+      "type": "hangul",
+      "day": 3,
+      "file": "hangul_003.json",
       "tts": "edge"
     }
   ]
