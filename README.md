@@ -1,4 +1,4 @@
-# Daily Korean — 외국인을 위한 한국어 쇼츠 파이프라인
+# Chingu Korean — 외국인을 위한 한국어 쇼츠 파이프라인
 
 영어권 학습자에게 **한국어를 영어로 설명**하는 9:16 쇼츠(YouTube Shorts / Instagram Reels / TikTok 공용)를 자동으로 만듭니다.
 API 키는 필요 없습니다. 콘텐츠는 Claude가 큐에 넣고, 음성은 무료 edge-tts(한국어 + 영어 여성 음성)를 씁니다.
@@ -52,7 +52,7 @@ python -m shorts voices              # 음성 샘플
 ## 설정 (Settings → Secrets and variables → Actions → Variables, 모두 선택)
 | 이름 | 기본값 | 설명 |
 |---|---|---|
-| `CHANNEL_NAME` | `Daily Korean` | 설명란 표기 |
+| `CHANNEL_NAME` | `Chingu Korean` | 설명란 표기 |
 | `VOICE_KO` | `ko-KR-SunHiNeural` | 한국어 음성. 다른 여성: `ko-KR-JiMinNeural`, `ko-KR-SeoHyeonNeural`, `ko-KR-YuJinNeural` |
 | `VOICE_EN` | `en-US-JennyNeural` | 영어 음성. 다른 여성: `en-US-AvaNeural`, `en-US-AriaNeural`, `en-US-EmmaNeural` |
 

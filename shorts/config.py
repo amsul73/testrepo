@@ -43,5 +43,5 @@ MEANING_GAP = float(os.getenv("MEANING_GAP", "0.8"))   # 한국어 발음 → �
 QUEUE_WARN_DAYS = 3   # 큐 남은 일수가 이 이하면 경고
 
 # 채널 표기
-CHANNEL_NAME = os.getenv("CHANNEL_NAME", "Daily Korean")
+CHANNEL_NAME = os.getenv("CHANNEL_NAME", "Chingu Korean")
 CTA_TEXT = os.getenv("CTA_TEXT", "Follow for a new Korean lesson every day!")

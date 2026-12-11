@@ -21,7 +21,7 @@ def metadata(data):
         tags = BASE_TAGS + ["koreanwords", "koreanvocabulary", "kdrama"]
     hashtags = " ".join(f"#{t}" for t in tags[:5])
     desc = (hook + "\n\n" + "\n".join(lines)
-            + f"\n\nNew lesson every day on {C.CHANNEL_NAME} — subscribe and learn Korean from zero!"
+            + f"\n\nNew lesson every day on {C.CHANNEL_NAME} — subscribe and learn Korean with your Korean chingu (friend)!"
             + "\nComment your score below 👇\n\n" + hashtags + " #shorts")
     caption = (hook + "\n\n" + "\n".join(lines) + "\n\nFollow for a new Korean lesson every day!\n\n"
                + " ".join(f"#{t}" for t in tags) + " #fyp")

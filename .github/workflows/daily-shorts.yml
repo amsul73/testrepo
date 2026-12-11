@@ -58,7 +58,7 @@ jobs:
       - name: Render
         if: steps.guard.outputs.skip != 'true'
         env:
-          CHANNEL_NAME: ${{ vars.CHANNEL_NAME || 'Daily Korean' }}
+          CHANNEL_NAME: ${{ vars.CHANNEL_NAME || 'Chingu Korean' }}
           VOICE_KO: ${{ vars.VOICE_KO || 'ko-KR-SunHiNeural' }}
           VOICE_EN: ${{ vars.VOICE_EN || 'en-US-JennyNeural' }}
         run: python -m shorts "${{ inputs.kind || 'next' }}" --count "${{ inputs.count || '1' }}"
