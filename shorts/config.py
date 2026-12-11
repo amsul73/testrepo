@@ -8,7 +8,7 @@ QUEUE_DIR = ROOT / "content" / "queue"      # Claude가 만든 JSON을 여기에
 USED_DIR = ROOT / "content" / "used"        # 사용한 큐 파일은 여기로 이동
 HISTORY_FILE = ROOT / "data" / "history.json"
 
-# 영상 규격 (Shorts / Reels / TikTok 공통 9:16)
+# 영상 규격 (Shorts / TikTok 공통 9:16)
 WIDTH, HEIGHT = 1080, 1920
 FPS = 30
 

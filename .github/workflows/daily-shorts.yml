@@ -1,7 +1,7 @@
 name: daily-shorts
 
 # 매일 한국어 쇼츠 1개를 렌더 → GitHub Release로 올림 (한글 시리즈 → 끝나면 단어 시리즈 순서).
-# 업로드는 Claude가 Release에서 받아 YouTube / Instagram / TikTok에 올림.
+# 업로드는 Claude가 Release에서 받아 YouTube / TikTok에 올림.
 on:
   schedule:
     # GitHub 예약 실행은 늦거나 건너뛰는 일이 있어 여러 번 시도. 그날(KST) 영상이 있으면 바로 종료.

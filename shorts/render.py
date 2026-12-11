@@ -1,5 +1,5 @@
 """Pillow로 장면(PNG) 그리기.
-콘텐츠는 Shorts/Reels/TikTok UI(위 상태바, 아래 캡션·버튼)에 가리지 않도록 y=220~1500 안에 배치."""
+콘텐츠는 Shorts/TikTok UI(위 상태바, 아래 캡션·버튼)에 가리지 않도록 y=220~1500 안에 배치."""
 from functools import lru_cache
 
 from PIL import Image, ImageDraw, ImageFont

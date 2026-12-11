@@ -19,13 +19,6 @@ Start with Hangul (the Korean alphabet), then the real words Koreans use every d
 Subscribe and learn Korean with your Korean chingu (friend)!
 ```
 
-## Instagram 소개 (150자 이내)
-```
-🇰🇷 Learn Korean in 60 sec a day
-Hangul → everyday words → K-drama phrases
-New lesson daily 👇
-```
-
 ## TikTok 소개 (80자 이내)
 ```
 Learn Korean in 60 sec a day 🇰🇷 New lesson daily!

@@ -1,6 +1,6 @@
 # Chingu Korean — 외국인을 위한 한국어 쇼츠 파이프라인
 
-영어권 학습자에게 **한국어를 영어로 설명**하는 9:16 쇼츠(YouTube Shorts / Instagram Reels / TikTok 공용)를 자동으로 만듭니다.
+영어권 학습자에게 **한국어를 영어로 설명**하는 9:16 쇼츠(YouTube Shorts / TikTok 공용)를 자동으로 만듭니다.
 API 키는 필요 없습니다. 콘텐츠는 Claude가 큐에 넣고, 음성은 무료 edge-tts(한국어 + 영어 여성 음성)를 씁니다.
 
 ```
@@ -24,8 +24,8 @@ content/queue/*.json ─▶ Pillow 장면 ─▶ 음성(한국어 발음 + 영�
 
 ## 업로드 흐름
 1. 매일 아침 Actions가 영상을 만들어 Release `hangul_dayNNN` / `words_dayNNN`에 올림
-2. Claude가 사용자 PC(Claude 데스크톱 앱 + 화면 제어)에서 Release를 받고 YouTube · Instagram · TikTok에 업로드
-3. 업로드 문구는 Release 안 `*.txt`: `[TITLE]`, `[YOUTUBE DESCRIPTION]`, `[YOUTUBE TAGS]`, `[INSTAGRAM / TIKTOK CAPTION]`
+2. Claude가 사용자 PC(Claude 데스크톱 앱 + 화면 제어)에서 Release를 받고 YouTube · TikTok에 업로드
+3. 업로드 문구는 Release 안 `*.txt`: `[TITLE]`, `[YOUTUBE DESCRIPTION]`, `[YOUTUBE TAGS]`, `[TIKTOK CAPTION]`
 4. 썸네일: `*_thumb.jpg` (= 영상 첫 화면)
 
 PC로 한꺼번에 받기: `download/download_windows.bat` (Windows) 또는 `download/download_mac.command` (Mac) 더블클릭

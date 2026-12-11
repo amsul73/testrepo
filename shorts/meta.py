@@ -1,4 +1,4 @@
-"""업로드용 제목/설명/태그 텍스트 (YouTube + Instagram/TikTok 캡션)."""
+"""업로드용 제목/설명/태그 텍스트 (YouTube + TikTok 캡션)."""
 from . import config as C
 
 BASE_TAGS = ["learnkorean", "korean", "koreanlanguage", "studykorean", "koreanforbeginners"]
@@ -31,6 +31,6 @@ def metadata(data):
 def write_upload_info(data, path):
     title, desc, tags, caption = metadata(data)
     text = (f"[TITLE]\n{title}\n\n[YOUTUBE DESCRIPTION]\n{desc}\n\n[YOUTUBE TAGS]\n{', '.join(tags)}\n\n"
-            f"[INSTAGRAM / TIKTOK CAPTION]\n{caption}\n")
+            f"[TIKTOK CAPTION]\n{caption}\n")
     path.write_text(text, encoding="utf-8")
     return text
