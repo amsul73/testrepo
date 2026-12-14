@@ -1,7 +1,18 @@
 {
   "hangul_day": 12,
-  "words_day": 0,
-  "words": [],
+  "words_day": 1,
+  "words": [
+    "안녕하세요",
+    "감사합니다",
+    "네",
+    "아니요",
+    "죄송합니다",
+    "괜찮아요",
+    "주세요",
+    "만나서 반가워요",
+    "잘 먹겠습니다",
+    "안녕히 가세요"
+  ],
   "rendered": [
     {
       "date": "2026-12-03",
@@ -85,6 +96,13 @@
       "type": "hangul",
       "day": 12,
       "file": "hangul_012.json",
+      "tts": "edge"
+    },
+    {
+      "date": "2026-12-15",
+      "type": "words",
+      "day": 1,
+      "file": "words_001.json",
       "tts": "edge"
     }
   ]
